@@ -5,7 +5,7 @@ description: Use when the user asks to run, start, continue or follow a saved pr
 
 # Run a Pathista workflow
 
-Pathista keeps the user's processes as workflows on pathista.com. A run hands you one step at a time; the server keeps
+Pathista keeps the user's processes as saved workflows. A run hands you one step at a time; the server keeps
 the position, the checklist and the history, so nothing gets skipped and the run can be resumed later.
 
 1. Find the workflow: call `listWorkflows` (pass `name` to filter). If none fits, say so and offer the `make-workflow`
@@ -25,4 +25,4 @@ the position, the checklist and the history, so nothing gets skipped and the run
    give the run link again.
 
 Never mark a todo done to get past a step, never invent evidence, and stop to ask the user when a step needs their
-decision or credentials.
+decision or sign-in.

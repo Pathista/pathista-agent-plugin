@@ -1,10 +1,9 @@
 {
   "name": "pathista",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Run your saved workflows step by step: the agent gets one step at a time and closes each checklist item with evidence.",
   "author": {
-    "name": "CleverSpark",
-    "url": "https://pathista.com"
+    "name": "CleverSpark"
   },
   "homepage": "https://pathista.com/?utm_source=github&utm_medium=plugin&utm_campaign=plugin-repo",
   "repository": "https://github.com/Pathista/pathista-agent-plugin",
@@ -14,8 +13,7 @@
     "checklist",
     "mcp",
     "process",
-    "release",
-    "agents"
+    "release"
   ],
   "privacyPolicyUrl": "https://pathista.com/privacy"
 }

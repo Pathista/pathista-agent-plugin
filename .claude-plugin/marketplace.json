@@ -2,8 +2,7 @@
   "name": "pathista",
   "description": "Pathista for Claude Code: saved workflows your agent runs one step at a time.",
   "owner": {
-    "name": "CleverSpark",
-    "url": "https://pathista.com"
+    "name": "CleverSpark"
   },
   "plugins": [
     {
